@@ -1,116 +1,170 @@
-<!-- ┌──────────────────────────────────────────────────────────────┐
-     │  SHOVIK BAIDYA · THE PROFILE DECK                            │
-     │  same table, same cream stock, same four neon suits          │
-     │  ♠ #0067ff · ♥ #ff0070 · ♦ #ff5200 · ♣ #03d352               │
-     └──────────────────────────────────────────────────────────────┘ -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- ✨ Shouvik Baidya — GitHub Profile README -->
+<!-- 🎨 Theme: Gradient Premium × Muted Aura (violet → pink) -->
+<!-- ✏️ Search for "TODO" in this file — replace placeholders -->
+<!-- (LinkedIn, Email, project links) before you publish! -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<div align="center">
-  <img src="./assets/hero-deck.svg" alt="Shouvik Baidya — The Profile Deck" width="100%" />
-</div>
+<!-- ═══════════ 🌈 GRADIENT HEADER ═══════════ -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a78bfa,100:ec4899&height=190&section=header&text=Shouvik%20Baidya&fontSize=48&fontColor=ffffff&fontAlignY=32&desc=Data%20Science%20%7C%20NLP%20%7C%20Explainable%20AI&descAlignY=55&descSize=18&animation=fadeIn" alt="Shouvik Baidya" width="100%"/>
+</p>
 
-<br />
+<!-- ✍️ Animated tagline -->
+<p align="center">
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C4B5FD&center=true&vCenter=true&width=680&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Fine-Tuning+LLMs+%26+NLP+%F0%9F%A7%A0;Exploring+Explainable+AI+(XAI)+%F0%9F%94%8D;Turning+Coffee+into+Models+%E2%98%95" alt="Typing SVG" />
+</a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/Baidya1483"><img src="https://komarev.com/ghpvc/?username=Baidya1483&color=191919&style=for-the-badge" alt="Profile views" /></a>
-  <a href="https://www.linkedin.com/in/shouvik-baidya-388943243/"><img src="https://img.shields.io/badge/OPEN_TO-RESEARCH_%26_COLLABS-FF0070?style=for-the-badge&labelColor=191919" alt="Open to research and collabs" /></a>
-  <img src="https://img.shields.io/badge/FOCUS-GenAI_NLP_XAI-03D352?style=for-the-badge&labelColor=191919" alt="Focus: GenAI · NLP · XAI" />
-</div>
+<!-- 📡 Status badges -->
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Baidya1483&label=Profile+Views&color=A78BFA&style=flat-square" alt="Profile Views"/>
+<img src="https://img.shields.io/badge/Open%20to-Research%20%26%20Collabs-A78BFA?style=flat-square&labelColor=0D1117" alt="Open to collaborations"/>
+<img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20NLP%20%C2%B7%20XAI-F472B6?style=flat-square&labelColor=0D1117" alt="Focus areas"/>
+</p>
 
-<div align="center">
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=2600&pause=1100&color=ECE9E1&background=191919&center=true&vCenter=true&repeat=true&random=false&width=640&height=76&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Fine-Tuning+LLMs+%26+NLP+%F0%9F%A7%A0;Exploring+Explainable+AI+%28XAI%29+%F0%9F%94%8D;Turning+Coffee+into+Models+%E2%98%95" alt="Aspiring Data Scientist · Fine-Tuning LLMs and NLP · Exploring Explainable AI · Turning Coffee into Models" />
-</div>
+<!-- ═══════════ 👋 ABOUT ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-<details>
-<summary>🂠 House Rules — quick nav</summary>
+👋 Hey there!
+<p align="center">
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="46" alt="waving hand"/>
+</p>
 
-- ♠ [About Me](#-about-me)
-- ♥ [What I'm Up To](#-what-im-up-to)
-- ♦ [Currently Exploring](#-currently-exploring)
-- ♣ [Featured Projects](#-featured-projects)
-- ♠ [GitHub Summary](#-github-summary)
-- ♥ [Tech Stack](#-tech-stack)
-- ♦ [Connect](#-connect)
+☕ Turning coffee into models and data into decisions — one gradient descent at a time.
 
-</details>
+🎓 B.Tech in Computer Science & Business Systems @ Techno International New Town, Kolkata 🇮🇳
+🧪 I live where Machine Learning meets real-world impact — from fine-tuning LLMs to making black-box models explainable
+🎯 2026 goals: publish more research 📝 · contribute to open source 🌱 · master multimodal AI 🎭
+<!-- ═══════════ 🚀 WHAT I'M UP TO ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-## ♠ About Me
+🚀 What I'm Up To
+🔭 Building an end-to-end Fake News Detection NLP pipeline with LightGBM
+🔬 Researching Multimodal Emotion Recognition — Whisper · Wav2Vec 2.0 · RoBERTa
+💼 Former AI & ML Intern @ Pitangent Analytics — fine-tuned TinyLlama, built time-series forecasting models
+📝 Published: "Explainable AI-based Crop Recommendation Systems for Improving Yield Predictions" (2025)
+🏅 Certified: Oracle Generative AI Professional · Oracle Cloud Infrastructure Data Science
+<!-- ═══════════ 🔬 CURRENTLY EXPLORING ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-☕ Turning **coffee into models** and **data into decisions** — one gradient descent at a time.
-🎓 **B.Tech in Computer Science & Business Systems** @ Techno International New Town, Kolkata 🇮🇳
-🤖 Living where **ML meets real-world impact** — fine-tuning LLMs by day, explaining black-box models by night.
-🎯 **2026 goals:** publish more research 📝 · contribute to open source 🌱 · master multimodal AI 🎭
+🔬 Currently Exploring
+<!-- TODO: tweak the % values to match your real progress -->
+I'm exploring…	Diving into
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91-72%25-A78BFA?style=flat-square&labelColor=0D1117" alt="Explainable AI 72%"/> Explainable AI	SHAP · LIME · model transparency
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%92%E2%96%91%E2%96%91%E2%96%91-65%25-F472B6?style=flat-square&labelColor=0D1117" alt="Multimodal AI 65%"/> Multimodal AI	Whisper · Wav2Vec 2.0 · RoBERTa fusion
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%8C%E2%96%91%E2%96%91-75%25-A78BFA?style=flat-square&labelColor=0D1117" alt="LLM Fine-tuning 75%"/> LLM Fine-tuning	TinyLlama · PEFT · LoRA
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91-70%25-F472B6?style=flat-square&labelColor=0D1117" alt="Advanced NLP 70%"/> Advanced NLP	Transformers · attention · embeddings
+<!-- ═══════════ 📌 FEATURED PROJECTS ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-## ♥ What I'm Up To
+📌 Featured Projects
+<!-- TODO: replace each "(#)" with your actual GitHub repo URLs -->
+Project	What it does	Built with
+📰 Fake News Detection	End-to-end NLP pipeline — raw text → features → tuned classifier, built for real-world deployment	Python LightGBM scikit-learn
+🎭 Multimodal Emotion Recognition	Fusing speech + text representations for deeper, fairer emotion understanding	Whisper Wav2Vec 2.0 RoBERTa
+🌾 XAI Crop Recommendation 📄 Published 2025	Explainable ML that recommends optimal crops & improves yield predictions	scikit-learn SHAP LIME
+<!-- ═══════════ 📈 PROFILE SUMMARY ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-- 🔭 Building an end-to-end **Fake News Detection** NLP pipeline with **LightGBM**
-- 🔬 **Multimodal Emotion Recognition** — Whisper · Wav2Vec 2.0 · RoBERTa
-- 💼 Former **AI & ML Intern @ Pitangent Analytics** — fine-tuned **TinyLlama** · time-series forecasting
-- 📝 Published *"Explainable AI-based Crop Recommendation Systems for Improving Yield Predictions"* (2025)
-- 🏅 **Oracle Generative AI Professional** · **Oracle Cloud Infrastructure Data Science**
+📈 GitHub Summary
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Baidya1483&theme=material_palenight" alt="Profile Details" width="100%"/>
+</p>
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Baidya1483&theme=material_palenight" alt="Repos per Language" width="32%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Baidya1483&theme=material_palenight" alt="Stats" width="32%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Baidya1483&theme=material_palenight" alt="Productive Time" width="32%"/>
+</p>
 
-## ♦ Currently Exploring
+<!-- ═══════════ 📊 STATS & STREAK ═══════════ -->
+📊 Stats & Streak
+<!-- NOTE: The public github-readme-stats instances (official + mirrors) are
+overloaded and often show "Maximum retries exceeded". The 📈 GitHub Summary
+section above already covers stats + languages, so we rely on that.
+Streak-stats (below) is a separate, healthy service. -->
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Baidya1483&hide_border=true&background=0D1117&border=3D2F5E&stroke=A78BFA&ring=F472B6&fire=F9A8D4&currStreakNum=FFFFFF&sideNums=A5A3C1&currStreakLabel=C4B5FD&sideLabels=A5A3C1&dates=8B93B8" alt="GitHub Streak"/>
+</p>
 
-<div align="center">
-  <img src="./assets/exploring.svg" alt="Currently Exploring — Explainable AI 72%, Multimodal AI 65%, LLM Fine-tuning 75%, Advanced NLP 70%" width="760" />
-</div>
+<!-- ═══════════ 🐍 CONTRIBUTION SNAKE ═══════════ -->
+🐍 Contribution Graph
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake.svg">
+<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake.svg">
+</picture>
+</p>
 
-## ♣ Featured Projects
+<!-- ═══════════ ⚡ TECH STACK ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-<div align="center">
-  <img src="./assets/card-fakenews.svg" alt="A♠ — Fake News Detection (NLP · Machine Learning)" width="250" />
-  <img src="./assets/card-emotion.svg" alt="K♥ — Multimodal Emotion Recognition" width="250" />
-  <img src="./assets/card-crop.svg" alt="Q♦ — XAI Crop Recommendation (Published 2025)" width="250" />
-</div>
+⚡ Tech Stack
+🧠 Languages & ML
 
-## ♠ GitHub Summary
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,sklearn,tensorflow,pytorch,mysql&theme=dark&perline=6" alt="Languages & ML icons"/>
+</p>
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Baidya1483&show_icons=true&hide_border=true&bg_color=191919&title_color=ECE9E1&text_color=ECE9E1&icon_color=0067FF&include_all_commits=true&count_private=true" alt="GitHub stats" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baidya1483&layout=compact&hide_border=true&bg_color=191919&title_color=ECE9E1&text_color=ECE9E1&icon_color=03D352&langs_count=8" alt="Top languages" width="100%" />
-    </td>
-  </tr>
-</table>
+🛠️ Tools & Platforms
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Baidya1483&background=191919&border=0067FF&border_radius=14&stroke=ECE9E1&ring=FF0070&fire=FF5200&currStreakNum=ECE9E1&sideNums=ECE9E1&currStreakLabel=ECE9E1&sideLabels=ECE9E1&dates=8A8A8A" alt="GitHub streak" width="460" />
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,md&theme=dark&perline=6" alt="Tools icons"/>
+</p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Baidya1483/Baidya1483/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</div>
+📦 Day-to-day data core
 
-## ♥ Tech Stack
+<p align="center">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/LightGBM-88C715?style=flat-square&labelColor=0D1117" alt="LightGBM"/>
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,sklearn,tensorflow,pytorch,mysql&theme=dark" alt="Languages and ML" height="46" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,md&theme=dark" alt="Tools" height="46" />
-</div>
+✨ AI extras
 
-<div align="center">
-  <br />
-  <img src="https://img.shields.io/badge/DATA_CORE-Pandas_NumPy_Jupyter_LightGBM-191919?style=for-the-badge&labelColor=0067FF" alt="Data core: Pandas, NumPy, Jupyter, LightGBM" />
-  <img src="https://img.shields.io/badge/AI_EXTRAS-HuggingFace_OracleCloud_Whisper_SHAP_LIME-191919?style=for-the-badge&labelColor=FF5200" alt="AI extras: Hugging Face, Oracle Cloud, Whisper, SHAP, LIME" />
-</div>
+<p align="center">
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=0D1117" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
+<img src="https://img.shields.io/badge/Whisper-8B5CF6?style=flat-square&labelColor=0D1117" alt="Whisper"/>
+<img src="https://img.shields.io/badge/SHAP-F472B6?style=flat-square&labelColor=0D1117" alt="SHAP"/>
+<img src="https://img.shields.io/badge/LIME-A78BFA?style=flat-square&labelColor=0D1117" alt="LIME"/>
+</p>
 
-## ♦ Connect
+<!-- ═══════════ 🤝 LET'S CONNECT ═══════════ -->
+<p align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/shouvik-baidya-388943243/"><img src="https://img.shields.io/badge/LINKEDIN-Shouvik_Baidya-0067FF?style=for-the-badge&logo=linkedin&logoColor=ECE9E1&labelColor=191919" alt="LinkedIn" /></a>
-  <a href="mailto:ai.shouvik.baidya@gmail.com"><img src="https://img.shields.io/badge/GMAIL-ai.shouvik.baidya%40gmail.com-FF5200?style=for-the-badge&logo=gmail&logoColor=ECE9E1&labelColor=191919" alt="Email" /></a>
-  <a href="https://github.com/Baidya1483"><img src="https://img.shields.io/badge/GITHUB-Baidya1483-ECE9E1?style=for-the-badge&logo=github&logoColor=191919&labelColor=191919" alt="GitHub" /></a>
-</div>
+🤝 Let's Connect
+<!-- TODO: replace each "(#)" with your real profile URL / email address -->
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+<a href="https://github.com/Baidya1483"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
-<div align="center">
-  <br />
-  <img src="./assets/footer-deck.svg" alt="Thanks for visiting! Designed with heart and coffee by Shouvik Baidya — drop a star on my repos!" width="100%" />
-</div>
+<!-- ═══════════ 🌈 GRADIENT FOOTER ═══════════ -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:a78bfa,100:7c3aed&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=68&animation=fadeIn" alt="footer" width="100%"/>
+</p>
+
+<p align="center">
+<i>Designed with ❤️ & ☕ by <b>Shouvik Baidya</b> — if you like what you see, drop a ⭐ on my repos!</i>
+</p>
